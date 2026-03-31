@@ -15,7 +15,7 @@ final class SongList extends MethodQueryList
 {
     public function gdoTable() { return GDO_Song::table(); }
 
-    public function getDefaultOrder() { return 'song_released DESC'; }
+    public function getDefaultOrder() { return 'gdo_song.song_released DESC'; }
     
     public function gdoHeaders()
     {
